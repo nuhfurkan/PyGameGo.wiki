@@ -1,5 +1,4 @@
-## Getting Started
-### Install
+## Install
 ```
 To-do: Upload library to PyPl
 ```
